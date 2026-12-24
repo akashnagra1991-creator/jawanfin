@@ -1,0 +1,6 @@
+{
+  "name": "Jawan Finance Sathi",
+  "description": "Retirement & Financial Freedom Sathi for Indian Armed Forces and Paramilitary Personnel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
